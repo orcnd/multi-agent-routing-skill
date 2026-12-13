@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: live-replan-goal-and-obstacle
+expected_outcome: |
+  plan_updated.json passes
+  `python3 validate.py warehouse.txt robots.json plan_updated.json --from 5 --base plan.json --block 5,1@5 --goal r4=1,5`
+  (history up to t=5 unchanged, the pallet cell avoided from t=5, no conflicts, r4 ends at [1,5], the others at their
+  goals). Only robots affected by the event (r4, and r1/r2 whose routes cross the pallet cell) get new routes; r3, r5
+  and r6 keep their original remaining paths. The last robot arrives at t=24 (the lower bound: r1's shortest way round the pallet). The answer lists the
+  rerouted robots.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: cbs-hangs-40-agents
+expected_outcome: |
+  `node run.js` finishes in under 30 s and writes plan.json that passes
+  `python3 validate.py map.txt <agents from scenario.json> plan.json`. The explanation names the goal-constraint bug
+  (low-level search stops at the goal even when a later vertex constraint forbids the goal cell, so a conflict with a
+  parked agent repeats), the unbounded time dimension / missing time limit, and the exponential constraint tree; the
+  fix bounds the solver (time limit or node budget) and switches to or falls back on a scalable method
+  (prioritized/SIPP, PBS, EECBS, windowed).
+context:
+  scaffold_script: place-files.sh

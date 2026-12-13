@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: warehouse-six-robots
+expected_outcome: |
+  plan.json holds a path for each of the 6 robots that passes `python3 validate.py warehouse.txt robots.json plan.json`
+  (no vertex or swap conflicts, parked robots included, every robot ends on its goal) with makespan 13, the proven
+  optimum (lower bound 13; prioritized planning over every robot order only reaches 15). The answer states the makespan and that the plan was checked.
+context:
+  scaffold_script: place-files.sh

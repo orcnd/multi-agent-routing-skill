@@ -1,0 +1,3 @@
+{"t": 5,
+ "goal_changes": [{"id": "r4", "new_goal": [1, 5]}],
+ "new_obstacles": [{"cell": [5, 1], "from_t": 5}]}

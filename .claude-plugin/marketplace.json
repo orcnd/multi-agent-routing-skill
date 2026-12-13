@@ -1,0 +1,1 @@
+{"name":"multi-agent-routing-skill","owner":{"name":"orcnd"},"plugins":[{"name":"multi-agent-routing","source":"./","description":"Plan collision-free routes for many moving agents, replan live, check every plan."}]}
