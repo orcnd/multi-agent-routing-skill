@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>multi-agent-routing · Claude skill</title><meta name="description" content="Plans collision-free routes for many robots or vehicles, replans when goals and obstacles change, and checks every plan before handing it over.">
+<title>multi-agent-routing · Claude skill</title><link rel="icon" type="image/svg+xml" href="assets/logo.svg"><meta name="description" content="Plans collision-free routes for many robots or vehicles, replans when goals and obstacles change, and checks every plan before handing it over.">
 <style>
-:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
+:root{--bg:#f4efe3;--ink:#1a2531;--muted:#5f6873;--line:#e2dccb;--acc:#d6402a;--soft:#f6e3dc;--surf:#fbf8f1;--grey:#2a8c8a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",system-ui,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 section{min-height:100vh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:72px 0}
@@ -11,7 +11,7 @@ section>.wrap{width:100%}
 h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacing:-.02em;margin:0 0 22px}
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
-.gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.fig{width:100%;display:block;margin:0 0 28px}
 .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
@@ -35,12 +35,13 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>multi-agent-routing</h1><p class="lede">Plans collision-free routes for many robots or vehicles, replans when goals and obstacles change, and checks every plan before handing it over.</p>
 <p><a class="btn" href="https://github.com/orcnd/multi-agent-routing-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of multi-agent-routing: how it works, test results, install commands">
+<img class="fig reveal" src="assets/header.svg" alt="multi-agent-routing: collision-free routes for whole fleets. Replans when goals move. Checks every plan.">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Name the problem (one-shot MAPF, live replanning, reactive avoidance, a hanging solver) and pick the algorithm</li><li>Run the bundled grid planner: prioritized SIPP over many orders, PBS, EECBS, then large neighbourhood search under a time limit</li><li>When something changes mid-run, repair locally: only affected agents get new routes, with an exact joint search for small groups</li><li>Validate every plan with the independent checker and report makespan against its lower bound</li></ol></div></section>
+<section><div class="wrap reveal"><h2>How it works</h2><img class="fig" src="assets/how-it-works.svg" alt="Four stations: name the problem, plan, repair on change, check"><ol class="steps"><li>Name the problem (one-shot MAPF, live replanning, reactive avoidance, a hanging solver) and pick the algorithm</li><li>Run the bundled grid planner: prioritized SIPP over many orders, PBS, EECBS, then large neighbourhood search under a time limit</li><li>When something changes mid-run, repair locally: only affected agents get new routes, with an exact joint search for small groups</li><li>Validate every plan with the independent checker and report makespan against its lower bound</li></ol></div></section>
+<section><div class="wrap reveal"><h2>What the checker catches</h2><img class="fig" src="assets/conflicts.svg" alt="Four conflict types: vertex, swap, cross, parked agent"></div></section>
+<section><div class="wrap reveal"><h2>Live fleets: three layers</h2><img class="fig" src="assets/layers.svg" alt="Fleet planner, local layer, safety layer"></div></section>
 <section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="93%"><span>93%</span></div><div class="bar w" data-h="93%"><span>93%</span></div></div><div class="grp"><div class="bar o" data-h="93%"><span>93%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div></div><div class="lbl"><div>iteration 1</div><div>iteration 2</div></div>
+<img class="fig" src="assets/results.svg" alt="Test results: 100% with the skill, 93% without">
 <p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $3.96.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>

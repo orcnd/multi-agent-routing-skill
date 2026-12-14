@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Conflicts the checker catches: vertex, swap, cross, parked agent">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="380" rx="24" fill="#f4efe3"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#1a2531">What check-plan.mjs catches</text>
+<text x="60" y="80" font-size="15" fill="#5f6873">Four ways two agents touch. Hand-written checkers most often miss the last one.</text>
+<rect x="60" y="110" width="250" height="250" rx="16" fill="#ffffff" fill-opacity=".55" stroke="#1a2531" stroke-opacity=".12"/>
+<rect x="98" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="154" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="210" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="98" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="154" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="210" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="98" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="154" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="210" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<line x1="124.0" y1="202.0" x2="180.0" y2="202.0" stroke="#2a8c8a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="124.0" cy="202.0" r="11" fill="#2a8c8a"/>
+<line x1="236.0" y1="202.0" x2="180.0" y2="202.0" stroke="#d6402a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="236.0" cy="202.0" r="11" fill="#d6402a"/>
+<g stroke="#1a2531" stroke-width="5" stroke-linecap="round"><line x1="171.0" y1="193.0" x2="189.0" y2="211.0"/><line x1="189.0" y1="193.0" x2="171.0" y2="211.0"/></g>
+<text x="185" y="315" text-anchor="middle" font-size="19" font-weight="700" fill="#1a2531">Vertex</text>
+<text x="185" y="340" text-anchor="middle" font-size="14" fill="#5f6873">same cell, same step</text>
+<rect x="340" y="110" width="250" height="250" rx="16" fill="#ffffff" fill-opacity=".55" stroke="#1a2531" stroke-opacity=".12"/>
+<rect x="378" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="434" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="490" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="378" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="434" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="490" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="378" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="434" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="490" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<path d="M404 202 Q432 164 460 202" fill="none" stroke="#2a8c8a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<path d="M460 202 Q432 240 404 202" fill="none" stroke="#d6402a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="404" cy="202" r="11" fill="#2a8c8a"/>
+<circle cx="460" cy="202" r="11" fill="#d6402a"/>
+<g stroke="#1a2531" stroke-width="5" stroke-linecap="round"><line x1="423.0" y1="193.0" x2="441.0" y2="211.0"/><line x1="441.0" y1="193.0" x2="423.0" y2="211.0"/></g>
+<text x="465" y="315" text-anchor="middle" font-size="19" font-weight="700" fill="#1a2531">Swap</text>
+<text x="465" y="340" text-anchor="middle" font-size="14" fill="#5f6873">trade cells in one step</text>
+<rect x="620" y="110" width="250" height="250" rx="16" fill="#ffffff" fill-opacity=".55" stroke="#1a2531" stroke-opacity=".12"/>
+<rect x="658" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="714" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="770" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="658" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="714" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="770" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="658" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="714" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="770" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<line x1="684.0" y1="146.0" x2="740.0" y2="202.0" stroke="#2a8c8a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="684.0" cy="146.0" r="11" fill="#2a8c8a"/>
+<line x1="740.0" y1="146.0" x2="684.0" y2="202.0" stroke="#d6402a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="740.0" cy="146.0" r="11" fill="#d6402a"/>
+<g stroke="#1a2531" stroke-width="5" stroke-linecap="round"><line x1="703.0" y1="165.0" x2="721.0" y2="183.0"/><line x1="721.0" y1="165.0" x2="703.0" y2="183.0"/></g>
+<text x="745" y="315" text-anchor="middle" font-size="19" font-weight="700" fill="#1a2531">Cross</text>
+<text x="745" y="340" text-anchor="middle" font-size="14" fill="#5f6873">diagonals cross mid-step</text>
+<rect x="900" y="110" width="250" height="250" rx="16" fill="#ffffff" fill-opacity=".55" stroke="#1a2531" stroke-opacity=".12"/>
+<rect x="938" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="994" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="1050" y="120" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="938" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="994" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="1050" y="176" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="938" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="994" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<rect x="1050" y="232" width="52" height="52" rx="6" fill="#1a2531" fill-opacity=".05"/>
+<line x1="964.0" y1="202.0" x2="1076.0" y2="202.0" stroke="#2a8c8a" stroke-width="5" stroke-linecap="round" stroke-opacity=".75"/>
+<circle cx="964.0" cy="202.0" r="11" fill="#2a8c8a"/>
+<circle cx="1020.0" cy="202.0" r="14" fill="#d6402a"/><text x="1020.0" y="207.0" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#fff">G</text>
+<g stroke="#1a2531" stroke-width="5" stroke-linecap="round"><line x1="1011.0" y1="171.0" x2="1029.0" y2="189.0"/><line x1="1029.0" y1="171.0" x2="1011.0" y2="189.0"/></g>
+<text x="1025" y="315" text-anchor="middle" font-size="19" font-weight="700" fill="#1a2531">Parked</text>
+<text x="1025" y="340" text-anchor="middle" font-size="14" fill="#5f6873">drives through an agent on its goal</text>
+</svg>

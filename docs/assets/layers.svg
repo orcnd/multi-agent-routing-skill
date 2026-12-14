@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Three layers for live fleets: fleet planner, local layer, safety layer">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="430" rx="24" fill="#f4efe3"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#1a2531">Live fleets run on three lines</text>
+<text x="60" y="80" font-size="15" fill="#5f6873">Each layer has its own job and its own clock.</text>
+<text x="60" y="144" font-size="19" font-weight="700" fill="#1a2531">Fleet planner</text>
+<text x="60" y="168" font-size="14" fill="#5f6873">central · on events and a 2 s check</text>
+<path d="M370 150 H1140" stroke="#d6402a" stroke-width="10" stroke-linecap="round"/>
+<circle cx="466.25" cy="150" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="466.25" y="186" text-anchor="middle" font-size="15" fill="#1a2531">local repair</text>
+<circle cx="658.75" cy="150" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="658.75" y="186" text-anchor="middle" font-size="15" fill="#1a2531">ID + windowed PBS</text>
+<circle cx="851.25" cy="150" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="851.25" y="186" text-anchor="middle" font-size="15" fill="#1a2531">keep clean plan</text>
+<circle cx="1043.75" cy="150" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="1043.75" y="186" text-anchor="middle" font-size="15" fill="#1a2531">everyone holds</text>
+<text x="60" y="234" font-size="19" font-weight="700" fill="#1a2531">Local layer</text>
+<text x="60" y="258" font-size="14" fill="#5f6873">each agent · every step</text>
+<path d="M370 240 H1140" stroke="#2a8c8a" stroke-width="10" stroke-linecap="round"/>
+<circle cx="466.25" cy="240" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="466.25" y="276" text-anchor="middle" font-size="15" fill="#1a2531">follow</text>
+<circle cx="658.75" cy="240" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="658.75" y="276" text-anchor="middle" font-size="15" fill="#1a2531">brake</text>
+<circle cx="851.25" cy="240" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="851.25" y="276" text-anchor="middle" font-size="15" fill="#1a2531">step aside</text>
+<circle cx="1043.75" cy="240" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="1043.75" y="276" text-anchor="middle" font-size="15" fill="#1a2531">ask for a route</text>
+<text x="60" y="324" font-size="19" font-weight="700" fill="#1a2531">Safety layer</text>
+<text x="60" y="348" font-size="14" fill="#5f6873">each agent · simplest code</text>
+<path d="M370 330 H1140" stroke="#1a2531" stroke-width="10" stroke-linecap="round"/>
+<circle cx="755" cy="330" r="11" fill="#f4efe3" stroke="#1a2531" stroke-width="5"/>
+<text x="755" y="366" text-anchor="middle" font-size="15" fill="#1a2531">stop inside stopping distance</text>
+<text x="370" y="404" font-size="13" fill="#5f6873">Fleet planner tries the stops left to right until one fits its time budget. The safety layer is the part a certifier reads.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="How it works: name the problem, plan, repair on change, check">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.d{transform:translate(450px,120px);animation:mv 12s ease-in-out infinite}@keyframes mv{0%{transform:translate(60px,120px);opacity:0}4%{opacity:1}8%,20%{transform:translate(150px,120px)}30%,42%{transform:translate(450px,120px)}52%,64%{transform:translate(750px,120px)}74%,86%{transform:translate(1050px,120px)}94%{transform:translate(1140px,120px);opacity:1}100%{transform:translate(1140px,120px);opacity:0}}@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<rect width="1200" height="300" rx="24" fill="#f4efe3"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#1a2531">The route every request takes</text>
+<path d="M60 120 H1140" stroke="#d6402a" stroke-width="12" stroke-linecap="round"/>
+<path d="M750 120 C 750 70, 1050 70, 1050 120" fill="none" stroke="#2a8c8a" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+<text x="900" y="72" text-anchor="middle" class="m" font-size="13" fill="#2a8c8a">live fleets loop here</text>
+<circle cx="150" cy="120" r="16" fill="#f4efe3" stroke="#1a2531" stroke-width="6"/>
+<text x="150" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1a2531">Name the problem</text>
+<text x="150" y="212" text-anchor="middle" font-size="15" fill="#5f6873">one-shot MAPF, live change,</text>
+<text x="150" y="238" text-anchor="middle" font-size="15" fill="#5f6873">reactive, or a hanging solver</text>
+<circle cx="450" cy="120" r="16" fill="#f4efe3" stroke="#1a2531" stroke-width="6"/>
+<text x="450" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1a2531">Plan</text>
+<text x="450" y="212" text-anchor="middle" class="m" font-size="15" fill="#d6402a">plan-grid.mjs</text>
+<text x="450" y="238" text-anchor="middle" font-size="15" fill="#5f6873">SIPP, PBS, EECBS, then LNS</text>
+<circle cx="750" cy="120" r="16" fill="#f4efe3" stroke="#1a2531" stroke-width="6"/>
+<text x="750" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1a2531">Repair on change</text>
+<text x="750" y="212" text-anchor="middle" class="m" font-size="15" fill="#d6402a">--prefix old.json --at T</text>
+<text x="750" y="238" text-anchor="middle" font-size="15" fill="#5f6873">only affected agents move</text>
+<circle cx="1050" cy="120" r="16" fill="#f4efe3" stroke="#1a2531" stroke-width="6"/>
+<text x="1050" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#1a2531">Check</text>
+<text x="1050" y="212" text-anchor="middle" class="m" font-size="15" fill="#d6402a">check-plan.mjs</text>
+<text x="1050" y="238" text-anchor="middle" font-size="15" fill="#5f6873">VERDICT: VALID or INVALID</text>
+<circle cx="1140" cy="120" r="9" fill="#1a2531"/>
+<text x="1140" y="270" text-anchor="end" font-size="14" fill="#5f6873">Hand over the plan with its verdict and makespan against the lower bound.</text>
+<circle class="d" r="9" fill="#1a2531" stroke="#f4efe3" stroke-width="4"/>
+</svg>

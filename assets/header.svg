@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="multi-agent-routing: collision-free routes for whole fleets">
+  <style>
+    text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .a{transform:translate(1100px,190px);animation:ra 9s ease-in-out infinite}
+    .b{transform:translate(980px,130px);animation:tb 9s ease-in-out infinite}
+    .w{opacity:0;animation:wt 9s linear infinite}
+    @keyframes ra{
+      0%{transform:translate(740px,290px);opacity:0}
+      5%{transform:translate(740px,290px);opacity:1}
+      30%{transform:translate(880px,290px)}
+      48%{transform:translate(980px,190px)}
+      78%{transform:translate(1210px,190px);opacity:1}
+      90%,100%{transform:translate(1210px,190px);opacity:0}}
+    @keyframes tb{
+      0%{transform:translate(980px,60px);opacity:0}
+      5%{transform:translate(980px,60px);opacity:1}
+      22%,56%{transform:translate(980px,140px)}
+      63%{transform:translate(980px,190px)}
+      76%{transform:translate(1080px,290px)}
+      90%{transform:translate(1210px,290px);opacity:1}
+      96%,100%{transform:translate(1210px,290px);opacity:0}}
+    @keyframes wt{0%,24%{opacity:0}28%,52%{opacity:1}56%,100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.a,.b,.w{animation:none}.w{opacity:1}}
+  </style>
+  <rect width="1280" height="400" rx="28" fill="#f4efe3"/>
+  <g stroke="#1a2531" stroke-opacity=".06">
+    <path d="M700 40 V360 M760 40 V360 M820 40 V360 M880 40 V360 M940 40 V360 M1000 40 V360 M1060 40 V360 M1120 40 V360 M1180 40 V360 M1240 40 V360"/>
+    <path d="M700 40 H1240 M700 100 H1240 M700 160 H1240 M700 220 H1240 M700 280 H1240 M700 340 H1240"/>
+  </g>
+  <g transform="translate(64 48) scale(.84)">
+    <rect width="128" height="128" rx="28" fill="#e9e1cf"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+      <path d="M18 46 H46 L82 82 V110" stroke="#2a8c8a"/>
+      <path d="M18 82 H46 L82 46 H110" stroke="#d6402a"/>
+    </g>
+    <circle cx="64" cy="64" r="14" fill="#e9e1cf" stroke="#1a2531" stroke-width="7"/>
+    <circle cx="110" cy="46" r="8" fill="#1a2531"/>
+    <circle cx="82" cy="110" r="8" fill="#1a2531"/>
+  </g>
+  <text x="64" y="206" class="mono" font-size="16" font-weight="600" fill="#d6402a" letter-spacing="2">CLAUDE SKILL</text>
+  <text x="64" y="258" font-size="54" font-weight="800" fill="#1a2531">multi-agent-routing</text>
+  <text x="64" y="304" font-size="24" fill="#5f6873">Collision-free routes for whole fleets.</text>
+  <text x="64" y="338" font-size="24" fill="#5f6873">Replans when goals move. Checks every plan.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+    <path d="M740 290 H880 L980 190 H1210" stroke="#d6402a"/>
+    <path d="M980 60 V190 L1080 290 H1210" stroke="#2a8c8a"/>
+  </g>
+  <g fill="#f4efe3" stroke="#1a2531" stroke-width="5">
+    <circle cx="740" cy="290" r="9"/>
+    <circle cx="1100" cy="190" r="9"/>
+    <circle cx="1210" cy="190" r="9"/>
+    <circle cx="980" cy="60" r="9"/>
+    <circle cx="1210" cy="290" r="9"/>
+    <rect x="962" y="172" width="36" height="36" rx="18" stroke-width="7"/>
+  </g>
+  <text x="1012" y="62" class="mono" font-size="15" fill="#5f6873">goal B</text>
+  <text x="1170" y="166" class="mono" font-size="15" fill="#5f6873">goal A</text>
+  <text x="1000" y="145" class="w mono" font-size="15" font-weight="600" fill="#2a8c8a">waits</text>
+  <circle class="a" r="11" fill="#1a2531" stroke="#f4efe3" stroke-width="4"/>
+  <circle class="b" r="11" fill="#1a2531" stroke="#f4efe3" stroke-width="4"/>
+</svg>
